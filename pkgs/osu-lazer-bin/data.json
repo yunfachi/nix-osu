@@ -8,10 +8,10 @@
     "appimage-hash": "sha256-TrvLW1gcA28WeFUAr1yNE60ebZMZb9Nr6PJFwqDqHS0="
   },
   "tachyon": {
-    "version": "2026.1201.0-tachyon",
-    "published-at": "2026-12-01T05:55:50Z",
-    "darwin-apple-silicon-hash": "sha256-C6XhEkmQXcFbUbPtF40tsyxO6ANhiNIo2PrVfVOt290=",
-    "darwin-intel-hash": "sha256-gltjqUIm0c9WT1VwcOZRr12BceAevTKsGCd5SkgJFG0=",
-    "appimage-hash": "sha256-lGUuP10hWWrq6X5VC22uA+io5eFq3EqqaU/NndJBu50="
+    "version": "2026.1204.0-tachyon",
+    "published-at": "2026-12-04T11:30:45Z",
+    "darwin-apple-silicon-hash": "sha256-1r8dW+g6hh80WqV/yyfyyZEQ/FKqW0+khLvm3nqP5LU=",
+    "darwin-intel-hash": "sha256-evfTxYuxbFgHXzvIiF+Il/NjInx9SKfMwUKqKbu3W9M=",
+    "appimage-hash": "sha256-dkgSwMvsuBu1tzdeXdgBJ27imvArxVYo9UDb0tc/DPM="
   }
 }
